@@ -1,0 +1,5 @@
+- hosts: snipeit
+  name: snipeit
+  roles:
+    - hello_world
+    - setup

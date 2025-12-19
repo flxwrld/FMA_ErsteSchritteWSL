@@ -1,0 +1,11 @@
+all:
+  hosts:
+    host1:
+      ansible_host: 10.10.0.5
+      ansible_user: support
+      ansible_password: FhLinux!Dev2025%fH
+
+snipeit:
+  hosts:
+    host1:
+ 

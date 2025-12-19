@@ -1,0 +1,33 @@
+
+# VS Code Server & Settings
+.vscode/
+.vscode-server/
+
+# Lokale Binaries
+_local/
+.local/
+bin/
+.local/bin/
+
+# Datenbanken
+snipeit/
+db_data/
+
+# Shell-Historie
+.bash_history
+
+# Python (falls genutzt)
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Node (falls genutzt)
+node_modules/
+dist/
+build/
+
+# System
+.DS_Store
+Thumbs
